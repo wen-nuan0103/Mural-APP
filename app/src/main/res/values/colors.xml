@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="xuan_paper">#FFFCF2DF</color>
+    <color name="cinnabar_primary">#FFA9472E</color>
+    <color name="stone_cyan">#FF28686A</color>
+    <color name="ink_teal">#FF183F3B</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
